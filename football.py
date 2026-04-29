@@ -57,8 +57,6 @@ while True:
     try:
         GameNumber = int(input(fix("أدخل رقم المباراة التي تريد البحث عن تفاصيلها: ")), 0)
 
-        print(bin(GameNumber))
-
         Team1 = GameNumber & 0b11111
         Team2 = (GameNumber >> 5) & 0b11111
         Satus =  (GameNumber >> 10) & 0b11
